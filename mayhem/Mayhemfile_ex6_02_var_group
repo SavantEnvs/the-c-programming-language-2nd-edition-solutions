@@ -1,0 +1,9 @@
+project: savantenvs/the-c-programming-language-2nd-edition-solutions
+target: ex6_02_var_group
+cmds:
+  - cmd: /mayhem/mayhem/out/ex6_02_var_group @@
+    afl: true
+    timeout: 2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ex6_02_var_group/testsuite

@@ -1,0 +1,9 @@
+project: savantenvs/the-c-programming-language-2nd-edition-solutions
+target: ex4_10_calculator
+cmds:
+  - cmd: /mayhem/mayhem/out/ex4_10_calculator @@
+    afl: true
+    timeout: 2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ex4_10_calculator/testsuite

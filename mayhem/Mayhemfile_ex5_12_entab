@@ -1,0 +1,9 @@
+project: savantenvs/the-c-programming-language-2nd-edition-solutions
+target: ex5_12_entab
+cmds:
+  - cmd: /mayhem/mayhem/out/ex5_12_entab @@
+    afl: true
+    timeout: 2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ex5_12_entab/testsuite

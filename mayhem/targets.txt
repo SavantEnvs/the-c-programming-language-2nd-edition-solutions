@@ -1,0 +1,21 @@
+# <target> <source> <argv-from-first-line: 0|1|nofiles> [driver -D knobs: input framing] [--entry=<file providing prog_main>]
+ex5_17_sort chapter_5/exercise_5_17/sort.c 1
+ex5_20_dcl chapter_5/exercise_5_20/dcl.c 0
+ex6_06_define chapter_6/exercise_6_06/define.c 0
+ex4_10_calculator chapter_4/exercise_4_10/calculator.c 0
+ex4_06_variables chapter_4/exercise_4_06/variables.c 0
+ex6_02_var_group chapter_6/exercise_6_02/var_group.c 1
+ex6_03_cross_referencer chapter_6/exercise_6_03/cross_referencer.c 0 -DSTDIN_MAX=4096 -DZERO_MALLOC=1
+ex6_04_words_frequency chapter_6/exercise_6_04/words_frequency.c 0
+ex6_01_count_c_keywords chapter_6/exercise_6_01/count_c_keywords.c 0
+ex5_19_undcl chapter_5/exercise_5_19/undcl.c 0 -DSTDIN_FINAL_NEWLINE=1
+ex3_02_escape chapter_3/exercise_3_02/escape.c 0
+ex3_03_expand chapter_3/exercise_3_03/expand.c 0
+ex1_24_check_syntax chapter_1/exercise_1_24/check_syntax.c 0
+ex1_23_c_remove_comments chapter_1/exercise_1_23/c_remove_comments.c 0
+ex5_13_tail chapter_5/exercise_5_13/tail.c 1
+ex5_12_entab chapter_5/exercise_5_12/entab.c 1
+ex7_07_find chapter_7/exercise_7_07/find.c nofiles
+ex7_02_print chapter_7/exercise_7_02/print.c 1
+ex5_10_expr chapter_5/exercise_5_10/expr.c 1
+ex7_04_minscanf chapter_7/exercise_7_04/minscanf.c 1 --entry=mayhem/minscanf_dispatch.c

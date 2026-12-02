@@ -1,0 +1,2 @@
+int a; /* block
+comment */ char *s = "/* not */"; // line

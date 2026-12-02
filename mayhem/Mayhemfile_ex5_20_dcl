@@ -1,0 +1,9 @@
+project: savantenvs/the-c-programming-language-2nd-edition-solutions
+target: ex5_20_dcl
+cmds:
+  - cmd: /mayhem/mayhem/out/ex5_20_dcl @@
+    afl: true
+    timeout: 2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ex5_20_dcl/testsuite

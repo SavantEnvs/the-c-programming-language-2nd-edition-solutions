@@ -1,0 +1,4 @@
+3
+#include <stdio.h>
+/* int commented; */
+"char *in_string;"
